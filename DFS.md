@@ -1,1 +1,8 @@
-DFS架构
+# DFS架构
+
+## DNameNode
+
+
+## DDataNode
+
+
